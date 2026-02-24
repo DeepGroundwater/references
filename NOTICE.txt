@@ -1,0 +1,64 @@
+NOTICE
+
+This repository contains code that uses and builds upon the following works:
+
+
+1. Lynker Cloud Native Water Resource Modeling Hydrofabric
+   --------------------------------------------------------
+   This code uses/builds off of the Lynker Cloud Native Water Resource
+   Modeling Hydrofabric dataset.
+
+   This dataset is made available under the Open Database License (ODbL).
+
+   Citation:
+       Johnson, J. M. (2022). National Hydrologic Geospatial Fabric
+       (hydrofabric) for the Next Generation (NextGen) Hydrologic Modeling
+       Framework, HydroShare
+       http://www.hydroshare.org/resource/129787b468aa4d55ace7b124ed27dbde
+
+
+2. NOAA-OWP t-route
+   -----------------
+   The level-pool reservoir routing physics, RFC-DA system, parameter
+   schema, and NWM default parameter values originate from NOAA's Office
+   of Water Prediction (NOAA-OWP) t-route routing engine.
+
+   Source: https://github.com/NOAA-OWP/t-route
+   Wiki:   https://github.com/NOAA-OWP/t-route/wiki/Reservoir-Routing
+
+
+3. NOAA-OWP NextGen Hydrofabric (NHF)
+   ------------------------------------
+   The elevation fraction heuristics (CREST_FRAC, INVERT_FRAC, MAX_FRAC)
+   used to derive weir crest, orifice invert, and maximum pool elevations
+   follow the conventions established in the NOAA-OWP NextGen Hydrofabric
+   (nhf-builds).
+
+   Source: https://github.com/NOAA-OWP/hydrofabric-builds/pull/1
+
+
+4. HydroLAKES
+   -----------
+   Lake and reservoir morphometric attributes (surface area, volume, depth,
+   elevation, shoreline length, discharge) are from the HydroLAKES v1.0
+   global database.
+
+   Citation:
+       Messager, M.L., Lehner, B., Grill, G., Nedeva, I., & Schmitt, O.
+       (2016). Estimating the volume and age of water stored in global
+       lakes using a geo-statistical approach. Nature Communications,
+       7, 13603. https://doi.org/10.1038/ncomms13603
+
+
+5. GRanD (Global Reservoir and Dam Database)
+   ------------------------------------------
+   Optional dam-specific attributes (height, length, purpose) are from the
+   GRanD v1.3 database.
+
+   Citation:
+       Lehner, B., Liermann, C.R., Revenga, C., Vörösmarty, C., Fekete, B.,
+       Crouzet, P., Döll, P., Endejan, M., Frenken, K., Magome, J., Nilsson,
+       C., Robertson, J., Rödel, R., Sindorf, N., & Wisser, D. (2011).
+       High-resolution mapping of the world's reservoirs and dams for
+       sustainable river-flow management. Frontiers in Ecology and the
+       Environment, 9(9), 494-502. https://doi.org/10.1890/100125

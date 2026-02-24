@@ -192,3 +192,11 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+
+# Geospatial data (downloaded at runtime, too large for git)
+data/raw/
+data/processed/
+*.gpkg
+*.nc
+*.parquet
+*.geoparquet

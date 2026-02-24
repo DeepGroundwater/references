@@ -1,0 +1,31 @@
+[project]
+name = "references"
+version = "0.1.0"
+description = "Reference datasets and formatting tools for DeepGroundwater"
+requires-python = ">=3.10"
+license = {text = "Apache-2.0"}
+dependencies = [
+    "geopandas>=0.14",
+    "pandas>=2.0",
+    "numpy>=1.24",
+    "requests>=2.28",
+    "tqdm>=4.64",
+    "shapely>=2.0",
+    "pyproj>=3.4",
+]
+
+[project.optional-dependencies]
+netcdf = ["xarray>=2023.1", "netcdf4>=1.6"]
+plot = ["matplotlib>=3.7"]
+all = ["xarray>=2023.1", "netcdf4>=1.6", "matplotlib>=3.7"]
+dev = ["pytest>=7.0", "ruff>=0.1"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "N", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["lakes/tests"]
